@@ -2,4 +2,4 @@
 ## Christian Fernando Jimbo Granda
 ### @cfjimbo
 
-**clase de fundamentos de programacion**
+**clase de fundamentos de programacion** texto normal
