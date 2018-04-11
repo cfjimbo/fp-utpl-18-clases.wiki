@@ -1,3 +1,7 @@
+# Paradigmas de la Programación
+
+## Por: Christian Jimbo
+
 Un paradigma de programación representa un enfoque particular o filosofía para diseñar soluciones. Los paradigmas difieren unos de otros, en los conceptos y la forma de abstraer los elementos involucrados en un problema, así como en los pasos que integran su solución del problema, en otras palabras, el cómputo.
 
 La resolución para los problemas debe suponer consecuentemente un avance significativo en al menos un parámetro que afecte a la ingeniería de software.
