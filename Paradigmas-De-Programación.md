@@ -20,8 +20,13 @@ El paradigma de programación que actualmente es el más utilizado es la "orient
 
 **Orientado a objetos.** El comportamiento del programa es llevado a cabo por objetos, entidades que representan elementos del problema a resolver y tienen atributos y comportamiento.
 
-**Otros son de aparición relativamente reciente y no forman parte del grupo principal:**
+**Otros son de aparición relativamente reciente y no forman parte del grupo principal, por ejemplo:**
 
 **Dirigido por eventos.** El flujo del programa está determinado por sucesos externos (por ejemplo, una acción del usuario).
 
 **Orientado a aspectos.** Apunta a dividir el programa en módulos independientes, cada uno con un comportamiento bien definido.
+
+**Bibliografía.**
+
+- http://www.4rsoluciones.com/blog/que-son-los-paradigmas-de-programacion-2/
+- https://www.infor.uva.es/~cvaca/asigs/docpar/intro.pdf
